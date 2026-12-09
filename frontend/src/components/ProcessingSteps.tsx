@@ -1,0 +1,4 @@
+const steps = ['Select Client', 'Upload Documents', 'Validate Documents', 'Start Processing', 'Processing Status', 'Results', 'Exceptions', 'Download Report']
+export default function ProcessingSteps({ active }: { active: number }) {
+  return <div className="grid grid-cols-2 gap-2 sm:grid-cols-4 xl:grid-cols-8">{steps.map((step, i) => <div key={step} className={`rounded-xl border px-3 py-3 ${i < active ? 'border-emerald-200 bg-emerald-50' : i === active ? 'border-blue-300 bg-blue-50' : 'border-slate-200 bg-white'}`}><div className={`mb-2 grid h-6 w-6 place-items-center rounded-full text-xs font-bold ${i < active ? 'bg-emerald-600 text-white' : i === active ? 'bg-blue-600 text-white' : 'bg-slate-100 text-slate-500'}`}>{i < active ? '✓' : i + 1}</div><p className={`text-xs font-semibold ${i === active ? 'text-blue-800' : 'text-slate-600'}`}>{step}</p></div>)}</div>
+}

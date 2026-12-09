@@ -1,0 +1,3 @@
+export default function ResultTable({ title, rows }: { title: string; rows: { label: string; value: string }[] }) {
+  return <div className="overflow-hidden rounded-xl border border-slate-200"><div className="border-b border-slate-100 bg-slate-50 px-4 py-3 text-sm font-semibold text-slate-800">{title}</div><div className="divide-y divide-slate-100">{rows.map(row => <div key={row.label} className="flex justify-between gap-4 px-4 py-3 text-sm"><span className="text-slate-500">{row.label}</span><span className="text-right font-semibold text-slate-800">{row.value}</span></div>)}</div></div>
+}
