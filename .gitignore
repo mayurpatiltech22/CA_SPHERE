@@ -22,3 +22,9 @@ build/
 .idea/
 .vscode/
 .DS_Store
+
+# CA_SPHERE generated files
+backend/reports/
+backend/storage_downloads/
+backend/sample_storage_test.txt
+backend/Client

@@ -13,6 +13,10 @@ from autonomous_agents.payroll.routes import router as payroll_router
 
 from autonomous_agents.financial_statements.routes import router as financial_router
 
+from shared.routes.auth_routes import router as auth_router
+
+from shared.routes.storage_routes import router as storage_router
+
 app = FastAPI(
     title="CA AI Platform",
     description="AI Powered Accounting and CA Automation Platform",
@@ -64,3 +68,11 @@ app.include_router(tds_router, prefix="/api/autonomous")
 app.include_router(payroll_router, prefix="/api/autonomous")
 
 app.include_router(financial_router, prefix="/api/autonomous")
+
+# ==========================================
+# AUTHENTICATION ROUTES
+# ==========================================
+
+app.include_router(auth_router)
+
+app.include_router(storage_router)

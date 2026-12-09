@@ -60,3 +60,17 @@ urllib3==2.8.0
 uvicorn==0.56.0
 websockets==15.0.1
 yarl==1.25.1
+fastapi
+uvicorn
+python-multipart
+pandas
+numpy
+openpyxl
+pymupdf
+pdfplumber
+supabase
+python-dotenv
+pydantic
+requests
+reportlab
+openai
