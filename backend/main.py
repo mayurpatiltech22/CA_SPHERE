@@ -17,6 +17,10 @@ from shared.routes.auth_routes import router as auth_router
 
 from shared.routes.storage_routes import router as storage_router
 
+from shared.routes.dashboard_routes import router as dashboard_router
+
+from ca_copilots.router import router as copilot_router
+
 app = FastAPI(
     title="CA AI Platform",
     description="AI Powered Accounting and CA Automation Platform",
@@ -76,3 +80,11 @@ app.include_router(financial_router, prefix="/api/autonomous")
 app.include_router(auth_router)
 
 app.include_router(storage_router)
+
+app.include_router(dashboard_router)
+
+# ==========================================
+# CA CO-PILOT ROUTES
+# ==========================================
+
+app.include_router(copilot_router)
